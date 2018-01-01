@@ -10,4 +10,5 @@ This command-line utility copies a file creating full source file path into dest
 # Examples
   `fpcopy c:\Users\Public\Pictures\picture01.jpg d:\temp\backup`
 
-This command creates the folder `d:\temp\backup\c\Users\Public\Pictures\` and copies the file `picture01.jpg` on it. So the new file full path will be `d:\temp\backup\c\Users\Public\Pictures\picture01.jpg`
+This command creates the folder `d:\temp\backup\c\Users\Public\Pictures\` and copies the file `picture01.jpg` on it. So the new file full path will be:
+`d:\temp\backup\c\Users\Public\Pictures\picture01.jpg`
